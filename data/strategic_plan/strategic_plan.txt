@@ -1,0 +1,167 @@
+﻿CityTech University – Faculty of Computing & Data Sciences (FCDS)
+Strategic Plan 2026–2030
+1. Executive Summary
+The Faculty of Computing & Data Sciences (FCDS) at CityTech University is a leading regional provider of education and research in computer science, data science, and artificial intelligence. The next four years (2026–2030) are a period of rapid technological, social, and economic change, characterized by the widespread adoption of AI, industry digitalization, and evolving labour market demands.
+This Strategic Plan sets out the faculty’s overarching direction, priorities, and objectives. It articulates five strategic themes:
+1. Student Success & Employability
+2. Innovative Teaching & Learning
+3. Research Excellence & Industry Engagement
+4. Digital Transformation & Data-Driven Operations
+5. Inclusion, Wellbeing & Sustainable Growth
+Within each theme, we define specific strategic objectives, associated key performance indicators (KPIs), and intended outcomes. This plan provides the high-level framework that will guide the development of more detailed action plans, annual operational plans, and performance reviews across departments.
+By 2030, FCDS aims to:
+• Become a top-10 faculty nationally in graduate employability in computing and data-related disciplines.
+• Establish at least three recognized centres of excellence in applied AI, cybersecurity, and data analytics.
+• Deliver a fully digitally enabled learning environment, combining on-campus and online modalities.
+• Embed principles of inclusion, wellbeing, and sustainability in all major decisions and initiatives.
+2. Organizational Context
+2.1 Vision, Mission and Values
+Vision
+To be a leading European faculty for inclusive, industry-relevant computing and data sciences, empowering graduates and researchers to shape a responsible digital future.
+Mission
+The Faculty of Computing & Data Sciences advances knowledge and practice in computing, AI, and data-driven technologies through:
+• High-quality, inclusive education;
+• Impactful, interdisciplinary research; and
+• Strategic collaboration with industry, community, and government.
+Core Values
+• Excellence: Striving for high standards in teaching, research, and service.
+• Innovation: Embracing creativity, experimentation, and continuous improvement.
+• Integrity: Acting transparently, ethically, and responsibly.
+• Inclusion: Promoting diversity, respect, and equitable opportunities.
+• Collaboration: Working across disciplines and sectors to maximize impact.
+2.2 External Environment
+The faculty operates in a competitive higher education market, with:
+• Growing demand for AI, data science, and cybersecurity skills.
+• Increasing expectations from students for flexible, technology-enhanced learning.
+• Stronger emphasis on employability, industry partnerships, and work-based learning.
+• Rising attention to ethical AI, data privacy, and digital security.
+• Policy expectations for widening participation, sustainability, and responsible innovation.
+These trends require FCDS to align its strategy with:
+• CityTech University’s institutional strategy and values;
+• National and European digital skills agendas; and
+• Industry’s evolving talent and research needs.
+2.3 Internal Strengths and Challenges
+Strengths
+• Established undergraduate and postgraduate programmes in Computer Science, Data Science, and AI.
+• A growing cohort of research-active staff and doctoral students.
+• Existing partnerships with regional tech companies and public sector organizations.
+• Modern computing laboratories and an on-campus data centre.
+Challenges
+• Variability in student outcomes and engagement across programmes.
+• Limited integration of real-world, project-based learning.
+• Fragmented data systems for student analytics, research outputs, and operations.
+• Need to improve diversity in student and staff profiles, particularly in under-represented groups.
+This Strategic Plan addresses these challenges by setting a clear direction for focused improvement.
+
+3. Strategic Themes and Objectives
+Theme 1: Student Success & Employability
+Objective 1.1 – Improve Graduate Employability Outcomes
+By 2030, increase the proportion of FCDS graduates in relevant employment or postgraduate study within six months of graduation from 82% to 92%.
+• Rationale: Employers increasingly demand work-ready graduates with both technical and transferable skills. Enhancing employability will support graduate success and strengthen the faculty’s reputation.
+• Key KPIs:
+• Graduate Employability Rate (%) within 6 months.
+• Number of students undertaking internships, placements, or industry projects.
+• Employer satisfaction ratings from annual partner surveys.
+• Time Horizon: 2026–2030.
+Objective 1.2 – Enhance Student Retention and Progression
+Reduce first-year dropout rates across undergraduate programmes from 14% to 8% by 2030.
+• Rationale: Student retention is a key indicator of academic quality, support, and engagement. Targeted interventions can improve student experience and success.
+• Key KPIs:
+• Year 1 to Year 2 progression rate.
+• Student satisfaction scores related to academic support.
+• Utilization of student support services.
+• Time Horizon: 2026–2030.
+
+Theme 2: Innovative Teaching & Learning
+Objective 2.1 – Implement a Digitally Enhanced Learning Model
+By 2029, ensure that 100% of FCDS programmes integrate a coherent blended learning model, with clearly designed online components and digital assessment strategies.
+• Rationale: Digital tools can enhance learning flexibility and personalization. A consistent, high-quality blended approach will improve student engagement and satisfaction.
+• Key KPIs:
+• Percentage of modules using active digital learning and formative e-assessment.
+• Student satisfaction with digital learning resources.
+• Staff digital pedagogy skills development (training completion rates).
+• Time Horizon: 2026–2029.
+Objective 2.2 – Embed Project-Based and Interdisciplinary Learning
+By 2030, introduce at least two major project-based modules in each undergraduate programme, including opportunities for interdisciplinary collaboration.
+• Rationale: Authentic, project-based learning mirrors real-world practice and fosters teamwork, problem-solving, and communication skills.
+• Key KPIs:
+• Number of project-based modules per programme.
+• Student feedback on project-based learning.
+• External stakeholder involvement in capstone projects.
+• Time Horizon: 2026–2030.
+Theme 3: Research Excellence & Industry Engagement
+Objective 3.1 – Strengthen Research Output and Quality
+By 2030, increase the number of peer-reviewed publications in recognized venues by 50% while improving citation impact and research visibility.
+• Rationale: Research excellence is central to academic reputation and innovation. Increased research output and quality will benefit teaching, reputation, and external funding.
+• Key KPIs:
+• Annual number of peer-reviewed publications.
+• Field-weighted citation impact.
+• Number and value of externally funded research projects.
+• Time Horizon: 2026–2030.
+Objective 3.2 – Build Strategic Industry and Community Partnerships
+By 2030, establish at least 15 active partnership agreements with industry and public sector organizations, including at least five long-term strategic partners.
+• Rationale: Partnerships support student employability, applied research, and innovation. They also broaden the faculty’s impact and relevance.
+• Key KPIs:
+• Number of active partnership agreements.
+• Number of joint research or innovation projects.
+• Volume of income from industry collaborations.
+• Time Horizon: 2026–2030.
+
+Theme 4: Digital Transformation & Data-Driven Operations
+Objective 4.1 – Develop an Integrated Data & Analytics Infrastructure
+By 2028, implement a secure, integrated data platform that consolidates key data sources (student, teaching, research, operations) for evidence-based decision-making.
+• Rationale: Fragmented data impedes effective planning and quality enhancement. An integrated platform will support analytics, reporting, and strategic monitoring.
+• Key KPIs:
+• Number of core systems integrated into the data platform.
+• Usage metrics of analytics dashboards by leadership and staff.
+• Time required to generate standard reports.
+• Time Horizon: 2026–2028.
+Objective 4.2 – Enhance Cybersecurity and Data Protection
+By 2029, achieve compliance with relevant cybersecurity and data protection standards, and reduce the number of significant security incidents to zero.
+• Rationale: Protecting institutional data and infrastructure is critical for trust, continuity, and legal compliance.
+• Key KPIs:
+• Number of reported data or security incidents.
+• Completion rate of staff cybersecurity training.
+• External audit/assessment results.
+• Time Horizon: 2026–2029.
+
+Theme 5: Inclusion, Wellbeing & Sustainable Growth
+Objective 5.1 – Advance Diversity and Inclusion
+By 2030, increase the representation of under-represented groups in student intake and academic staff by 30% relative to 2025 baselines.
+• Rationale: Diverse communities foster more creative, innovative, and just learning environments. Ensuring equitable access aligns with institutional values and societal expectations.
+• Key KPIs:
+• Demographic diversity of students and staff.
+• Participation in outreach and widening participation activities.
+• Inclusion and belonging scores in staff and student surveys.
+• Time Horizon: 2026–2030.
+Objective 5.2 – Promote Wellbeing and Sustainable Workloads
+By 2030, improve staff and student wellbeing scores by 20 percentage points and reduce reported workload-related stress indicators.
+• Rationale: Sustainable workloads and wellbeing are essential to long-term academic quality and staff retention.
+• Key KPIs:
+• Staff and student wellbeing survey scores.
+• Staff turnover and sickness absence rates.
+• Participation in wellbeing initiatives.
+• Time Horizon: 2026–2030.
+4. Risk Management and Assumptions
+Key risks to successful implementation include:
+• Resource constraints: limited budget or staff to implement new initiatives.
+• Technological change: fast-moving tech developments that outpace curriculum updates.
+• Regulatory changes: new accreditation, data protection, or funding rules.
+• Change fatigue: resistance or overload among staff and students.
+Mitigation strategies:
+• Prioritization of high-impact initiatives.
+• Phased implementation and realistic timelines.
+• Open communication and involvement of staff and students.
+• Continuous environmental scanning and agile adjustments.
+5. Governance and Monitoring
+Implementation of this Strategic Plan will be overseen by:
+• The Faculty Executive Board, chaired by the Dean.
+• The Teaching & Learning Committee and Research & Innovation Committee.
+• Dedicated Theme Leads for each strategic theme.
+Monitoring mechanisms:
+• Annual review of KPIs and progress reports.
+• Mid-term strategy review in 2028.
+• Integration with departmental planning and workload allocation.
+• Public communication of key achievements and lessons learned.
+This plan provides the strategic framework. Detailed action plans and operational policies will be developed and updated annually, aligned with the objectives outlined above.
+

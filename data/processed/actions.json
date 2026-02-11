@@ -1,0 +1,151 @@
+[
+  {
+    "id": "AP1.1",
+    "title": "Establish an Industry Placement and Internship Scheme",
+    "full_text": "Establish an Industry Placement and Internship Scheme • Description: Design and launch a structured placement and internship scheme for undergraduate students across all programmes, including standardized agreements, support processes, and credit-bearing options. • Related Strategic Objective(s): SO1.1, SO3.2 • Owner / Lead: Associate Dean for External Engagement; Career Services Coordinator • Timeline: Jan 2026 – Dec 2027 (pilot), full implementation 2028 onwards • Key Tasks: • Map priority industry sectors and target companies. • Develop placement policies, risk assessments, and support materials. • Pilot with 50 students in 2027, then scale. • KPIs / Deliverables: • Number of students participating in placements annually. • Student and employer satisfaction scores. • Conversion rate from placements to job offers. • Dependencies: Partnership agreements (AP3.2), employer engagement events (AP1.3)",
+    "declared_objectives": [
+      "SO1.1",
+      "SO3.2"
+    ]
+  },
+  {
+    "id": "AP1.2",
+    "title": "Integrate Employability Skills into the Curriculum",
+    "full_text": "Integrate Employability Skills into the Curriculum • Description: Embed explicit employability skills (CV writing, interview skills, teamwork, communication) into core first- and second-year modules. • Related Strategic Objective(s): SO1.1, SO2.2 • Owner / Lead: Director of Teaching & Learning; Programme Leaders • Timeline: Sept 2026 – June 2028 • Key Tasks: • Define a faculty-wide employability skills framework. • Map skills to module learning outcomes. • Provide staff workshops on embedding employability. • KPIs / Deliverables: • Number of modules with explicit employability outcomes. • Student self-assessed employability confidence scores. • Feedback from employers on graduate skills. • Dependencies: Staff training programme (AP2.1)",
+    "declared_objectives": [
+      "SO1.1",
+      "SO2.2"
+    ]
+  },
+  {
+    "id": "AP1.3",
+    "title": "Run Annual Tech Career and Networking Fair",
+    "full_text": "Run Annual Tech Career and Networking Fair • Description: Organize an annual on-campus and virtual tech career fair, inviting regional and national employers, alumni, and professional bodies. • Related Strategic Objective(s): SO1.1, SO3.2 • Owner / Lead: Career Services Coordinator; Alumni Relations Officer • Timeline: Annually from 2026 • Key Tasks: • Secure participation from at least 30 organizations in the first year. • Coordinate employer talks, CV clinics, and mock interviews. • Collect follow-up data on internship and job offers. • KPIs / Deliverables: • Number of participating organizations and students. • Student satisfaction with the event. • Number of opportunities generated (internships, interviews). • Dependencies: Employer database (AP3.2), marketing and communications support. Strategic Objective SO1.2 – Enhance Student Retention and Progression",
+    "declared_objectives": [
+      "SO1.1",
+      "SO3.2"
+    ]
+  },
+  {
+    "id": "AP1.4",
+    "title": "Implement Early Warning and Academic Support System",
+    "full_text": "Implement Early Warning and Academic Support System • Description: Deploy an early warning system that identifies at-risk students based on attendance, assessment performance, and engagement analytics, coupled with targeted academic support. • Related Strategic Objective(s): SO1.2, SO4.1 • Owner / Lead: Associate Dean for Student Experience; Student Support Services Manager • Timeline: Sept 2026 – June 2029 • Key Tasks: • Define at-risk indicators and thresholds. • Integrate data sources into a monitoring dashboard. • Train advisors and tutors on intervention protocols. • KPIs / Deliverables: • Reduction in first-year dropout rate. • Number of students receiving targeted support. • Student satisfaction with academic support. • Dependencies: Data platform implementation (AP4.1)",
+    "declared_objectives": [
+      "SO1.2",
+      "SO4.1"
+    ]
+  },
+  {
+    "id": "AP1.5",
+    "title": "Enhance Peer Mentoring and Transition Support",
+    "full_text": "Enhance Peer Mentoring and Transition Support • Description: Expand peer mentoring, induction, and transition programmes for incoming students, focusing on under-represented groups. • Related Strategic Objective(s): SO1.2, SO5.1 • Owner / Lead: Student Experience Officer; Programme Leaders • Timeline: Sept 2026 – June 2028 • Key Tasks: • Recruit and train student mentors. • Develop mentoring guidelines and resources. • Evaluate impact on progression and wellbeing. • KPIs / Deliverables: • Number of mentees and mentors participating. • Progression rates among mentees vs. non-participants. • Feedback from mentees and mentors. • Dependencies: Inclusion strategy actions (AP5.1) Theme 2: Innovative Teaching & Learning Strategic Objective SO2.1 – Implement a Digitally Enhanced Learning Model",
+    "declared_objectives": [
+      "SO1.2",
+      "SO5.1"
+    ]
+  },
+  {
+    "id": "AP2.1",
+    "title": "Staff Digital Pedagogy Training Programme",
+    "full_text": "Staff Digital Pedagogy Training Programme • Description: Deliver a structured training programme for academic staff on blended learning design, use of virtual learning environments (VLEs), and digital assessment tools. • Related Strategic Objective(s): SO2.1 • Owner / Lead: Director of Teaching & Learning; Educational Technology Team • Timeline: Jan 2026 – Dec 2027 (core rollout); refreshers ongoing • Key Tasks: • Develop training modules (online and workshops). • Set minimum training expectations for all teaching staff. • Provide one-to-one support for early adopters. • KPIs / Deliverables: • Percentage of staff completing training. • Quality of digital learning design (peer-reviewed). • Student satisfaction with digital learning experiences. • Dependencies: VLE enhancement (AP4.3 – optional future action)",
+    "declared_objectives": [
+      "SO2.1"
+    ]
+  },
+  {
+    "id": "AP2.2",
+    "title": "Redesign Core Modules for Blended Delivery",
+    "full_text": "Redesign Core Modules for Blended Delivery • Description: Redesign at least 40% of core modules in each programme to adopt a blended delivery model with active learning, online labs, and formative e-assessment. • Related Strategic Objective(s): SO2.1 • Owner / Lead: Programme Leaders; Module Coordinators • Timeline: Sept 2026 – June 2029 • Key Tasks: • Identify priority modules. • Apply faculty digital design guidelines. • Pilot redesigned modules and gather feedback. • KPIs / Deliverables: • Percentage of core modules redesigned. • Student engagement and completion rates. • Feedback on module design from students and peer reviewers. • Dependencies: Staff digital training (AP2.1) Strategic Objective SO2.2 – Embed Project-Based and Interdisciplinary Learning",
+    "declared_objectives": [
+      "SO2.1"
+    ]
+  },
+  {
+    "id": "AP2.3",
+    "title": "Introduce Interdisciplinary Capstone Projects",
+    "full_text": "Introduce Interdisciplinary Capstone Projects • Description: Create a faculty-wide capstone project framework enabling students from different programmes (e.g., Computer Science, Data Science, Cybersecurity) to work on joint projects. • Related Strategic Objective(s): SO2.2, SO3.2 • Owner / Lead: Capstone Projects Coordinator; Programme Leaders • Timeline: Design in 2026; pilot in 2027; full rollout 2028–2030 • Key Tasks: • Develop shared learning outcomes and assessment criteria. • Identify suitable interdisciplinary project topics. • Recruit industry and community partners as project sponsors. • KPIs / Deliverables: • Number of interdisciplinary capstone projects. • Student feedback on capstone experience. • Partner satisfaction and repeat sponsorship rate. • Dependencies: Partnership development (AP3.2), staff workload planning.",
+    "declared_objectives": [
+      "SO2.2",
+      "SO3.2"
+    ]
+  },
+  {
+    "id": "AP2.4",
+    "title": "Establish a Project-Based Learning Support Hub",
+    "full_text": "Establish a Project-Based Learning Support Hub • Description: Set up a support hub providing guidance, resources, and tools for staff and students involved in project-based learning. • Related Strategic Objective(s): SO2.2 • Owner / Lead: Director of Teaching & Learning; Library & Learning Support • Timeline: Jan 2027 – Dec 2028 • Key Tasks: • Develop online resources and templates for project planning. • Offer workshops on teamwork, agile methods, and project management. • Provide advisory drop-in sessions. • KPIs / Deliverables: • Utilization of hub services (visits, workshop attendance). • Student confidence in project skills. • Quality of project outputs (as assessed via rubrics). • Dependencies: None critical; alignment with AP2.3. Theme 3: Research Excellence & Industry Engagement Strategic Objective SO3.1 – Strengthen Research Output and Quality",
+    "declared_objectives": [
+      "SO2.2"
+    ]
+  },
+  {
+    "id": "AP3.1",
+    "title": "Launch Faculty Research Development Programme",
+    "full_text": "Launch Faculty Research Development Programme • Description: Introduce a structured programme including writing retreats, mentoring, grant-writing workshops, and seed funding to support staff research. • Related Strategic Objective(s): SO3.1 • Owner / Lead: Director of Research; Research Committee • Timeline: Jan 2026 – Dec 2030 (ongoing) • Key Tasks: • Identify research themes aligned with faculty strengths. • Offer annual seed funding calls. • Provide training on publishing and open science practices. • KPIs / Deliverables: • Number of publications per FTE academic staff. • Number and value of funded research projects. • Staff participation in development activities. • Dependencies: Institutional research policies and infrastructure. Strategic Objective SO3.2 – Build Strategic Industry and Community Partnerships",
+    "declared_objectives": [
+      "SO3.1"
+    ]
+  },
+  {
+    "id": "AP3.2",
+    "title": "Develop an Industry & Community Partner Portfolio",
+    "full_text": "Develop an Industry & Community Partner Portfolio • Description: Systematically identify, categorize, and manage relationships with industry and community partners through a centralized partner portfolio. • Related Strategic Objective(s): SO1.1, SO3.2 • Owner / Lead: Associate Dean for External Engagement • Timeline: Jan 2026 – Dec 2027 (initial build); ongoing maintenance • Key Tasks: • Map existing informal and formal partnerships. • Prioritize partners based on strategic alignment. • Establish a partner relationship management process. • KPIs / Deliverables: • Number of active partnership agreements. • Number of joint initiatives (projects, events). • Partner satisfaction and renewal rates. • Dependencies: Support from university partnerships office.",
+    "declared_objectives": [
+      "SO1.1",
+      "SO3.2"
+    ]
+  },
+  {
+    "id": "AP3.3",
+    "title": "Establish Applied AI and Data Analytics Centre",
+    "full_text": "Establish Applied AI and Data Analytics Centre • Description: Create a cross-cutting Applied AI and Data Analytics Centre to coordinate research, innovation projects, and external engagement. • Related Strategic Objective(s): SO3.1, SO3.2, SO4.1 • Owner / Lead: Dean; Director of Research • Timeline: Planning 2026; establishment 2027; growth 2028–2030 • Key Tasks: • Define centre governance and thematic focus areas. • Secure seed funding and core staff. • Initiate flagship projects with industry and public sector partners. • KPIs / Deliverables: • Number of projects and publications under the centre. • External funding attracted. • Media and policy impact indicators. • Dependencies: Space allocation, university approval processes. Theme 4: Digital Transformation & Data-Driven Operations Strategic Objective SO4.1 – Develop an Integrated Data & Analytics Infrastructure",
+    "declared_objectives": [
+      "SO3.1",
+      "SO3.2",
+      "SO4.1"
+    ]
+  },
+  {
+    "id": "AP4.1",
+    "title": "Implement Faculty Data Platform and Dashboards",
+    "full_text": "Implement Faculty Data Platform and Dashboards • Description: Implement a secure data platform that integrates student records, learning analytics, research outputs, and operational data with configurable dashboards for leadership and programme teams. • Related Strategic Objective(s): SO4.1, SO1.2, SO3.1 • Owner / Lead: Faculty IT Manager; Data & Analytics Lead • Timeline: Jan 2026 – Dec 2028 • Key Tasks: • Define data governance and access policies. • Integrate priority data sources. • Design role-based dashboards for different user groups. • KPIs / Deliverables: • Number of datasets integrated. • Frequency of dashboard usage by staff. • Reduction in time to generate routine reports. • Dependencies: University IT policies, cybersecurity measures (AP4.2) Strategic Objective SO4.2 – Enhance Cybersecurity and Data Protection",
+    "declared_objectives": [
+      "SO4.1",
+      "SO1.2",
+      "SO3.1"
+    ]
+  },
+  {
+    "id": "AP4.2",
+    "title": "Faculty Cybersecurity Improvement Programme",
+    "full_text": "Faculty Cybersecurity Improvement Programme • Description: Conduct a cybersecurity assessment and implement a targeted programme to improve infrastructure security, awareness, and compliance with data protection regulations. • Related Strategic Objective(s): SO4.2 • Owner / Lead: Faculty IT Manager; Information Security Officer • Timeline: Jan 2026 – Dec 2029 • Key Tasks: • Perform risk assessment and penetration testing. • Upgrade firewalls, access controls, and monitoring tools. • Deliver mandatory cybersecurity training for staff and students. • KPIs / Deliverables: • Number of significant security incidents (aim: zero). • Completion rate of cybersecurity training. • External audit results. • Dependencies: Central IT and legal teams. Theme 5: Inclusion, Wellbeing & Sustainable Growth Strategic Objective SO5.1 – Advance Diversity and Inclusion",
+    "declared_objectives": [
+      "SO4.2"
+    ]
+  },
+  {
+    "id": "AP5.1",
+    "title": "Widening Participation and Outreach Programme",
+    "full_text": "Widening Participation and Outreach Programme • Description: Develop outreach activities targeting schools and communities with low participation in computing and higher education, with a focus on under-represented groups. • Related Strategic Objective(s): SO5.1, SO1.2 • Owner / Lead: Inclusion & Outreach Coordinator • Timeline: Jan 2026 – Dec 2030 • Key Tasks: • Partner with local schools and community organizations. • Offer coding workshops, taster days, and summer schools. • Monitor and evaluate conversion to applications and enrolments. • KPIs / Deliverables: • Number of outreach events and participants. • Application and enrolment rates from target groups. • Diversity indicators in new student cohorts. • Dependencies: Collaboration with university widening participation office.",
+    "declared_objectives": [
+      "SO5.1",
+      "SO1.2"
+    ]
+  },
+  {
+    "id": "AP5.2",
+    "title": "Faculty Inclusion and Belonging Initiatives",
+    "full_text": "Faculty Inclusion and Belonging Initiatives • Description: Implement initiatives to foster inclusion and belonging for all staff and students, such as mentoring schemes, staff networks, and inclusive curriculum reviews. • Related Strategic Objective(s): SO5.1, SO5.2 • Owner / Lead: Inclusion & Wellbeing Committee • Timeline: Sept 2026 – Dec 2030 • Key Tasks: • Establish staff and student networks (e.g., Women in Tech, BAME in Computing). • Review curricula for inclusive examples and case studies. • Develop events and campaigns celebrating diversity. • KPIs / Deliverables: • Inclusion and belonging scores in surveys. • Participation in networks and events. • Qualitative feedback from focus groups. • Dependencies: Staff development (AP2.1), communications support. Strategic Objective SO5.2 – Promote Wellbeing and Sustainable Workloads",
+    "declared_objectives": [
+      "SO5.1",
+      "SO5.2"
+    ]
+  },
+  {
+    "id": "AP5.3",
+    "title": "Workload Review and Wellbeing Support Programme",
+    "full_text": "Workload Review and Wellbeing Support Programme • Description: Review academic and professional staff workload allocation models and enhance wellbeing support services to reduce stress and improve work–life balance. • Related Strategic Objective(s): SO5.2 • Owner / Lead: Dean; HR Business Partner • Timeline: Jan 2027 – Dec 2029 • Key Tasks: • Conduct workload surveys and focus groups. • Adjust workload models where appropriate. • Strengthen counselling, wellbeing workshops, and flexible working options. • KPIs / Deliverables: • Staff wellbeing and workload satisfaction scores. • Staff turnover and sickness absence rates. • Uptake of wellbeing initiatives. • Dependencies: University HR policies, budget constraints. 3. Monitoring and Review Progress on these action items will be reviewed: • Quarterly by the Faculty Executive Board; • Annually as part of the university’s planning and performance cycle; • With input from staff–student liaison committees and external stakeholders. Actions may be adjusted, postponed, or expanded based on emerging evidence, resource constraints, and new opportunities.",
+    "declared_objectives": [
+      "SO5.2"
+    ]
+  }
+]
